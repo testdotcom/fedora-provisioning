@@ -7,7 +7,28 @@
 
 - name: Install packages
   ansible.builtin.dnf5:
-    name: [neovim, tree-sitter-cli, git, ripgrep, fd-find, gcc, make, unzip, fzf, xz, gawk, cowsay, fortune-mod, ldns-utils, bat, du-dust, lsd]
+    name: [
+      neovim,
+      tree-sitter-cli,
+      git,
+      ripgrep,
+      fd-find,
+      gcc,
+      make,
+      unzip,
+      fzf,
+      xz,
+      libicu,
+      podman,
+      gawk,
+      bat,
+      eza,
+      plocate,
+      jq,
+      git-delta,
+      cowsay,
+      fortune-mod
+    ]
     state: present
     install_weak_deps: false
   become: true
